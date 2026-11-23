@@ -13,12 +13,37 @@ public class LigneDevis {
         this.quantite = quantite;
     }
 
+    public Integer getId(){
+        return id;
+    }
     public String getDesignation (){
         return designation;
     }
-
     public Integer getQuantite (){
-
         return quantite;
     }
+    public Integer getPrixUnitaire(){
+        return prixUnitaire;
+    }
+    public String getTypeLigne(){
+        return typeLigne;
+    }
+
+    public void setId(Integer nvId){
+        this.id = nvId;
+    }
+    public void setDesignation(String nvDesignation){
+        this.designation = nvDesignation;
+    }
+    public void setQuantite(Integer nvQuantite){
+        this.quantite = nvQuantite;
+    }
+    public void setPrixUnitaire(Integer nvPrixUnitaire){
+        this.prixUnitaire = nvPrixUnitaire;
+    }
+    public void setTypeLigne(String nvTypeLigne){
+        this.typeLigne = nvTypeLigne;
+    }
+
+
 }

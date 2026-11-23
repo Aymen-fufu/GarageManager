@@ -1,6 +1,6 @@
 package model;
 
-import java.util.Date;
+import java.sql.Date;
 
 public class Intervention {
 
@@ -11,17 +11,47 @@ public class Intervention {
     private String diagnostic;
     private Boolean statut;
 
-    public Intervention (Date dateEntree, Date dateSortie){
+    public Intervention (){
 
-        this.dateEntree = dateEntree;
-        this.dateSortie = dateSortie;
     }
 
+    public Integer getId (){
+        return id;
+    }
     public Date getDateEntree() {
+
         return dateEntree;
     }
-
     public Date getDateSortie(){
         return dateSortie;
     }
+    public String getDescriptionPanne(){
+        return descriptionPanne;
+    }
+    public String getDiagnostic(){
+        return diagnostic;
+    }
+    public Boolean getStatut(){
+        return statut;
+    }
+
+    public void setId(Integer nvId){
+        this.id = nvId;
+    }
+    public void setDateEntree(Date nvDateEntree){
+        this.dateEntree = nvDateEntree;
+    }
+    public void setDateSortie(Date nvDateSortie){
+        this.dateSortie = nvDateSortie;
+    }
+    public void setDescriptionPanne(String nvDescriptionPanne){
+        this.descriptionPanne = nvDescriptionPanne;
+    }
+    public void setDiagnostic(String nvDiagnostic){
+        this.diagnostic = nvDiagnostic;
+    }
+    public void setStatut(Boolean nvStatut){
+        this.statut = nvStatut;
+    }
+
 }
