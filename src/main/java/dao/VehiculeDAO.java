@@ -45,7 +45,7 @@ public class VehiculeDAO {
         }
     }
 
-    public Client rechercherParImmatriculation(String immatriculation) throws SQLException {
+    public Vehicule rechercherParImmatriculation(String immatriculation) throws SQLException {
 
         String sql = "SELECT * FROM Vehicule WHERE vehicule_id = ?";
         try (Connection conn = DatabaseConnection.getConnection(); PreparedStatement ps = conn.prepareStatement(sql)){

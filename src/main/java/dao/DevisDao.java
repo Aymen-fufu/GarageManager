@@ -30,9 +30,6 @@ public class DevisDao {
 
     public void modifier(Devis devis)throws SQLException{
 
-
-
-
         String sql = "UPDATE Devis\n" +
                 "SET date_creation = ?, statut = ?\n" +
                 "WHERE devis_id = ?\n";

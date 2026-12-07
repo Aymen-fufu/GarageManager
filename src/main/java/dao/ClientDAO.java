@@ -61,7 +61,6 @@ public class ClientDAO {
 
                     return client;
                 }
-
             }
         }
         return null;
